@@ -1,0 +1,7 @@
+# BlueTrack Requirements
+# Core dependencies are Python standard library only (tkinter, sqlite3, json, threading)
+# Optional for real Bluetooth hardware scanning:
+# pybluez==0.23
+
+# For packaging:
+pyinstaller==6.3.0

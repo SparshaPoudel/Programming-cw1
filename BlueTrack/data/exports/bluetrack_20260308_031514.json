@@ -1,0 +1,26 @@
+{
+    "tool": "BlueTrack - Bluetooth Device Scanner & Tracker",
+    "exported_at": "2026-03-08T03:15:14.829353",
+    "stats": {
+        "total_devices": 12,
+        "critical": 2,
+        "high": 3,
+        "sessions": 7
+    },
+    "devices": [
+        {
+            "mac": "FC:03:9F:5D:DF:0B",
+            "name": "Unknown",
+            "rssi": -95,
+            "class": "Unknown",
+            "time": "03:15:07"
+        },
+        {
+            "mac": "77:13:EA:85:52:3F",
+            "name": "Unknown",
+            "rssi": -45,
+            "class": "Unknown",
+            "time": "03:15:07"
+        }
+    ]
+}
